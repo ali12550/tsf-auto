@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Shutter Factory | Automotive Photo & Video Studio</title>
+  <meta name="description" content="Professional automotive photography and videography for car shows, exhibitions, private builds, and rollouts. 5+ years capturing speed and style.">
+  <link rel="icon" type="image/x-icon" href="https://static.parastorage.com/client/pfavico.ico">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lucide Icons for premium visual styling -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- --- NAVIGATION NAVBAR --- -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" id="nav-logo">
+        THE SHUTTER FACTORY<span>.</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link active" id="nav-home-link">Home</a></li>
+        <li><a href="services.html" class="nav-link" id="nav-services-link">Services</a></li>
+        <li><a href="shop.html" class="nav-link" id="nav-shop-link">Shop</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact-link">Contact</a></li>
+      </ul>
+      <button class="nav-cart-btn" id="nav-cart-btn" aria-label="Open Shopping Cart">
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close" style="display: none;"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- --- HERO SECTION --- -->
+  <header class="hero" id="hero">
+    <!-- Video background -->
+    <div class="hero-video-container">
+      <video class="hero-video" id="hero-video" src="assets/video_1.mp4" autoplay muted loop playsinline></video>
+    </div>
+    <!-- Fallback background image -->
+    <div class="hero-bg" id="hero-bg"></div>
+    <!-- Gradient overlay for readability -->
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content container">
+      <span class="hero-experience animate-fade-in">Automotive Photo & Video Specialist</span>
+      <h1 class="hero-title animate-fade-in" style="animation-delay: 0.1s;">
+        Capturing Speed <br>With <span>Precision</span>
+      </h1>
+      <p class="hero-description animate-fade-in" style="animation-delay: 0.2s;">
+        Professional automotive media for car shows, drift events, rollouts, track days, and custom builds. Tailored visual packages built to respect the shooter and the build.
+      </p>
+      <div class="hero-buttons animate-fade-in" style="animation-delay: 0.3s;">
+        <a href="services.html" class="btn btn-primary" id="hero-cta-services">
+          Explore Packages <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+        <a href="#portfolio" class="btn btn-secondary" id="hero-cta-portfolio">View Car Gallery</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- PORTFOLIO SECTION --- -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">The Garage</span>
+        <h2 class="section-title">Automotive Showcase</h2>
+      </div>
+
+      <!-- Filters -->
+      <div class="portfolio-filters" id="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All Media</button>
+        <button class="filter-btn" data-filter="photo">Stills & Rollers</button>
+        <button class="filter-btn" data-filter="video">Cinematic Promos</button>
+        <button class="filter-btn" data-filter="aerial">Track & Drift</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid" id="portfolio-grid">
+        <!-- Item 1 -->
+        <div class="portfolio-item glass-card" data-category="photo" data-img="assets/img_16.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_16.jpg" alt="Automotive Porsche Stance" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Stills</span>
+            <h3 class="portfolio-title">Porsche Stance Capture</h3>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="portfolio-item glass-card" data-category="photo" data-img="assets/img_12.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_12.jpg" alt="Automotive JDM Build Detail" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Stills</span>
+            <h3 class="portfolio-title">Custom Stance Details</h3>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="portfolio-item glass-card" data-category="photo" data-img="assets/img_5.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_5.jpg" alt="High Speed Rolling Shot Highway Roller" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Rollers</span>
+            <h3 class="portfolio-title">High-Speed Motion Roller</h3>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="portfolio-item glass-card" data-category="photo" data-img="assets/img_3.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_3.jpg" alt="Classic Sunset Stills Shoot" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Stills</span>
+            <h3 class="portfolio-title">Classic Golden Hour Stills</h3>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="portfolio-item glass-card" data-category="photo" data-img="assets/img_6.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_6.jpg" alt="Custom Alloy Wheel Details" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Stills</span>
+            <h3 class="portfolio-title">Custom Wheel & Brake Details</h3>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="portfolio-item glass-card" data-category="photo" data-img="assets/img_11.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_11.jpg" alt="Showcase Rollout Photoshoot" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Rollers</span>
+            <h3 class="portfolio-title">Showcase Meet Rollout</h3>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="portfolio-item glass-card" data-category="aerial" data-img="assets/img_md16.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_md16.jpg" alt="Trackside Drift Aerial Drone View" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Track & Drift</span>
+            <h3 class="portfolio-title">Trackside Drift Angle</h3>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="portfolio-item glass-card" data-category="aerial" data-img="assets/img_md11.jpg">
+          <div class="portfolio-img-wrapper">
+            <img src="assets/img_md11.jpg" alt="Aerial Meet Stills Overview" loading="lazy">
+          </div>
+          <div class="portfolio-view-icon"><i data-lucide="eye"></i></div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Track & Drift</span>
+            <h3 class="portfolio-title">Aerial Meet Assembly</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- SERVICES OVERVIEW SECTION --- -->
+  <section class="section" id="services-summary" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">What We Do</span>
+        <h2 class="section-title">Automotive Media Packages</h2>
+      </div>
+
+      <div class="services-summary-grid">
+        <!-- Photography Card -->
+        <div class="service-card glass-card">
+          <div class="service-icon-box"><i data-lucide="camera"></i></div>
+          <h3 class="service-card-title">Automotive Photography</h3>
+          <p class="service-card-description">
+            High-definition car show coverage, rolling motion blurs, detailed close-up build showcases, dealership inventory captures, and aerial track stills.
+          </p>
+          <ul class="service-card-list">
+            <li>Car Show & Meet Stills Coverage</li>
+            <li>High-Speed Motion Rolling Shots</li>
+            <li>Carbon Details & Engine Bay Close-Ups</li>
+            <li>Trackside & Aerial Drone Photography</li>
+          </ul>
+          <a href="services.html" class="btn btn-secondary btn-block">View Photography Pricing</a>
+        </div>
+
+        <!-- Videography Card -->
+        <div class="service-card glass-card">
+          <div class="service-icon-box"><i data-lucide="video"></i></div>
+          <h3 class="service-card-title">Cinematic Videography</h3>
+          <p class="service-card-description">
+            4K cinematic car promos, drift recaps, custom builder spotlight videos, track day exhaust series, and engaging social media reels/shorts.
+          </p>
+          <ul class="service-card-list">
+            <li>Cinematic Car Show Highlights</li>
+            <li>Exhaust sound clips & Rev rollouts</li>
+            <li>Short-form Reels / TikToks / Shorts</li>
+            <li>Dynamic FPV Drone Track chases</li>
+          </ul>
+          <a href="services.html" class="btn btn-secondary btn-block">View Videography Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FEATURED MERCHANDISE SECTION --- -->
+  <section class="section" id="merch-featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">The Shop</span>
+        <h2 class="section-title">Creator & Automotive Gear</h2>
+      </div>
+
+      <div class="shop-grid">
+        <!-- Product 1 -->
+        <div class="product-card glass-card" data-id="eat-sleep-create-mouse-pad" data-name="Eat Sleep Create Mouse Pad" data-price="29.99" data-img="assets/deskmat_mockup.jpg">
+          <div class="product-img-box">
+            <span class="product-badge">Best Seller</span>
+            <img src="assets/deskmat_mockup.jpg" alt="Eat Sleep Create Desk Mat Mouse Pad">
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">"Eat Sleep Create" Desk Mat</h3>
+            <div class="product-meta">
+              <span class="product-price">$29.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card glass-card" data-id="official-mouse-pad-extra-wide" data-name="Official Mouse Pad Extra Wide" data-price="29.99" data-img="assets/deskmat_mockup.jpg">
+          <div class="product-img-box">
+            <img src="assets/deskmat_mockup.jpg" alt="Official Mouse Pad Extra Wide Desk Mat">
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">TSF Official Desk Mat (Extra Wide)</h3>
+            <div class="product-meta">
+              <span class="product-price">$29.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card glass-card" data-id="respect-the-shooter-t-shirt" data-name="Respect The Shooter Premium Tee" data-price="24.99" data-img="assets/car_hero.jpg">
+          <div class="product-img-box">
+            <span class="product-badge">New Apparel</span>
+            <div style="background-color: #16161a; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+              <i data-lucide="shirt" style="width: 8rem; height: 8rem; color: var(--accent-gold); opacity: 0.85;"></i>
+              <span style="position: absolute; bottom: 2rem; font-size: 1.1rem; color: var(--text-secondary); font-family: var(--font-heading); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Respect The Shooter</span>
+            </div>
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">"Respect The Shooter" Premium Tee</h3>
+            <div class="product-meta">
+              <span class="product-price">$24.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 5rem;">
+        <a href="shop.html" class="btn btn-primary" id="view-shop-all-btn">
+          Visit Shop Merch <i data-lucide="shopping-bag" class="btn-icon"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CONTACT & OUTREACH SECTION --- -->
+  <section class="section" id="contact" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Information Panel -->
+        <div class="contact-info-panel glass-card">
+          <h2 class="contact-info-title">Let's Connect</h2>
+          <p class="contact-info-text">
+            Ready to shoot your build or cover your next car show event? Fill out the contact form, send us an email, or give us a call to book a session. Let's create visual gold.
+          </p>
+
+          <div class="contact-details">
+            <!-- Item 1 -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i data-lucide="phone"></i></div>
+              <div>
+                <span class="contact-detail-label">Phone</span>
+                <span class="contact-detail-val">267-667-2215</span>
+              </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <span class="contact-detail-label">Email</span>
+                <span class="contact-detail-val">masinophoto@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 5rem;">
+            <span class="contact-detail-label" style="margin-bottom: 1.5rem; display: block;">Follow Us on Social</span>
+            <div class="social-links">
+              <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
+              <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Panel -->
+        <div class="contact-form glass-card">
+          <h2 class="form-title">Book a Shoot</h2>
+          <form id="contact-form-element">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="Your Email" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone" class="form-label">Phone</label>
+                <input type="tel" id="contact-phone" class="form-input" placeholder="Your Phone (Optional)">
+              </div>
+              <div class="form-group">
+                <label for="contact-project" class="form-label">Shoot Type</label>
+                <select id="contact-project" class="form-input" style="appearance: none; background-color: var(--bg-tertiary);" required>
+                  <option value="" disabled selected>Select Service...</option>
+                  <option value="Car Show Coverage">Car Show Coverage</option>
+                  <option value="Private Build Shoot">Private Build Shoot</option>
+                  <option value="Rolling Motion Shots">Rolling Motion Shots</option>
+                  <option value="Track Day / Drift Video">Track Day / Drift Video</option>
+                  <option value="dealership">Dealership Inventory</option>
+                </select>
+              </div>
+              <div class="form-group full-width">
+                <label for="contact-message" class="form-label">Build / Event Details</label>
+                <textarea id="contact-message" class="form-input" placeholder="Tell us about your build (make, model, mods), or details of your upcoming car show event..." required></textarea>
+              </div>
+            </div>
+            <div class="form-group full-width">
+              <button type="submit" class="btn btn-primary" style="width: 100%;" id="contact-submit-btn">
+                Submit Request <i data-lucide="send" class="btn-icon"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <!-- Col 1 -->
+      <div class="footer-col-brand">
+        <h3>THE SHUTTER FACTORY<span>.</span></h3>
+        <p class="footer-desc">
+          Professional automotive media and custom content studio. Utilizing over 5 years of photography and videography experience to capture speed, stance, and style.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
+          <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook"></i></a>
+        </div>
+      </div>
+
+      <!-- Col 2 -->
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services & Package Builder</a>
+          <a href="shop.html">Merchandise Shop</a>
+          <a href="#contact">Contact & Bookings</a>
+        </div>
+      </div>
+
+      <!-- Col 3 -->
+      <div class="footer-col">
+        <h4>Studio Policies</h4>
+        <div class="footer-links">
+          <a href="#" class="policy-link-trigger" data-type="privacy">Privacy Policy</a>
+          <a href="#" class="policy-link-trigger" data-type="accessibility">Accessibility Statement</a>
+          <a href="#" class="policy-link-trigger" data-type="shipping">Shipping Policy</a>
+          <a href="#" class="policy-link-trigger" data-type="terms">Terms & Conditions</a>
+          <a href="#" class="policy-link-trigger" data-type="refund">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 The Shutter Factory. All Rights Reserved. Powered by TSF Studios.</p>
+    </div>
+  </footer>
+
+  <!-- --- SLIDE-OUT SHOPPING CART PANEL --- -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Cart</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Cart"><i data-lucide="x"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+      <!-- Dynamic list in js -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Subtotal</span>
+        <span class="cart-total-val" id="cart-total-val">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" id="checkout-btn">
+        Proceed to Checkout <i data-lucide="credit-card" class="btn-icon"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- --- INTERACTIVE MODAL (LIGHTBOX & PRODUCT DETAILS) --- -->
+  <div class="modal" id="interactive-modal">
+    <button class="modal-close" id="modal-close-btn" aria-label="Close Dialog"><i data-lucide="x"></i></button>
+    
+    <!-- Lightbox Layout -->
+    <div class="modal-content" id="lightbox-modal-content" style="display: none;">
+      <img src="" alt="Expanded View" class="gallery-modal-img" id="lightbox-img">
+      <div class="gallery-modal-info">
+        <span class="gallery-modal-cat" id="lightbox-cat">Photography</span>
+        <h3 class="gallery-modal-title" id="lightbox-title">Project Title</h3>
+      </div>
+    </div>
+
+    <!-- Product Details / Custom Action Layout -->
+    <div class="glass-card dialog-modal-card" id="dialog-modal-content" style="display: none;">
+      <div class="dialog-modal-header">
+        <h3 class="dialog-modal-title" id="dialog-title">Product Details</h3>
+      </div>
+      <div style="display: flex; gap: 3rem; flex-direction: column; align-items: center;">
+        <div id="dialog-product-img-box" style="width: 15rem; height: 15rem; background-color: var(--bg-primary); border-radius: 12px; border: 1px solid var(--border-glass); display: flex; align-items: center; justify-content: center;">
+          <img src="" id="dialog-product-img" style="width: 85%; height: 85%; object-fit: contain;">
+        </div>
+        <div style="width: 100%; text-align: left;">
+          <p id="dialog-product-desc" style="color: var(--text-secondary); font-size: 1.4rem; line-height: 1.6; margin-bottom: 2rem;">
+            This is a premium high-quality official product from The Shutter Factory studio merchandise collection.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-glass); padding-top: 2rem;">
+            <span style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 700; color: var(--accent-gold);" id="dialog-product-price">$0.00</span>
+            <button class="btn btn-primary" id="dialog-add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- JAVASCRIPT SOURCES --- -->
+  <script src="js/app.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/shop.js"></script>
+  <script>
+    lucide.createIcons();
+    
+    // Smooth transition between static bg image and video once video is playing
+    const heroVideo = document.getElementById('hero-video');
+    const heroBg = document.getElementById('hero-bg');
+    if (heroVideo && heroBg) {
+      heroVideo.addEventListener('playing', () => {
+        heroVideo.classList.add('loaded');
+        heroBg.style.opacity = '0';
+      });
+    }
+  </script>
+</body>
+</html>

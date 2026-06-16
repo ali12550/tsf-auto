@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merch Shop | The Shutter Factory</title>
+  <meta name="description" content="Browse official creative merchandise from The Shutter Factory. Premium carbon topographic desk mats, creator apparel, and streetwear.">
+  <link rel="icon" type="image/x-icon" href="https://static.parastorage.com/client/pfavico.ico">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lucide Icons for premium visual styling -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- --- NAVIGATION NAVBAR --- -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        THE SHUTTER FACTORY<span>.</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link" id="nav-home-link">Home</a></li>
+        <li><a href="services.html" class="nav-link" id="nav-services-link">Services</a></li>
+        <li><a href="shop.html" class="nav-link active" id="nav-shop-link">Shop</a></li>
+        <li><a href="index.html#contact" class="nav-link" id="nav-contact-link">Contact</a></li>
+      </ul>
+      <button class="nav-cart-btn" id="nav-cart-btn" aria-label="Open Shopping Cart">
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close" style="display: none;"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- --- SHOP HERO TITLE --- -->
+  <header class="section" style="padding-top: 15rem; padding-bottom: 4rem; text-align: center;">
+    <div class="container">
+      <span class="section-subtitle">TSF Official Merchandise</span>
+      <h1 class="section-title" style="font-size: 5rem;">Respect The Shooter Shop</h1>
+      <p style="color: var(--text-secondary); max-width: 700px; margin: 2rem auto 0 auto; font-size: 1.6rem; line-height: 1.7;">
+        Premium high-quality accessories, carbon track desk mats, and creator apparel designed for car enthusiasts, photographers, and builders. Elevate your creative setup.
+      </p>
+    </div>
+  </header>
+
+  <!-- --- SHOP CONTENT GRID --- -->
+  <section class="section" style="padding-top: 2rem; min-height: 60vh;">
+    <div class="container">
+      
+      <!-- Filters and Sorting Bar -->
+      <div class="shop-filters-bar glass-card" style="padding: 2rem 3rem; border-radius: 12px; margin-bottom: 4rem;">
+        <div class="portfolio-filters" style="margin-bottom: 0; justify-content: flex-start; gap: 1rem;">
+          <button class="filter-btn active" data-shop-filter="all">All Products</button>
+          <button class="filter-btn" data-shop-filter="mats">Desk Mats</button>
+          <button class="filter-btn" data-shop-filter="apparel">Apparel</button>
+        </div>
+
+        <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+          <div style="position: relative; display: flex; align-items: center;">
+            <input type="text" id="shop-search" class="form-input" placeholder="Search products..." style="padding-right: 4rem; width: 220px; font-size: 1.4rem;">
+            <i data-lucide="search" style="position: absolute; right: 1.5rem; color: var(--text-muted); width: 1.6rem; height: 1.6rem;"></i>
+          </div>
+          
+          <select id="shop-sort" class="form-input" style="padding: 1rem 3rem 1rem 1.5rem; background-color: var(--bg-tertiary); font-size: 1.4rem; appearance: none; cursor: pointer; width: 180px;">
+            <option value="default">Default Sorting</option>
+            <option value="low-to-high">Price: Low to High</option>
+            <option value="high-to-low">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Shop Products Grid -->
+      <div class="shop-grid" id="shop-products-grid">
+        <!-- Product 1 -->
+        <div class="product-card glass-card" data-id="eat-sleep-create-mouse-pad" data-name="Eat Sleep Create Mouse Pad" data-price="29.99" data-category="mats" data-img="assets/deskmat_mockup.jpg">
+          <div class="product-img-box">
+            <span class="product-badge">Best Seller</span>
+            <img src="assets/deskmat_mockup.jpg" alt="Eat Sleep Create Desk Mat Mouse Pad">
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">"Eat Sleep Create" Desk Mat</h3>
+            <div class="product-meta">
+              <span class="product-price">$29.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card glass-card" data-id="official-mouse-pad-extra-wide" data-name="Official Mouse Pad Extra Wide" data-price="29.99" data-category="mats" data-img="assets/deskmat_mockup.jpg">
+          <div class="product-img-box">
+            <img src="assets/deskmat_mockup.jpg" alt="Official Mouse Pad Extra Wide Desk Mat">
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">TSF Official Desk Mat (Extra Wide)</h3>
+            <div class="product-meta">
+              <span class="product-price">$29.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card glass-card" data-id="respect-the-shooter-t-shirt" data-name="Respect The Shooter Premium Tee" data-price="24.99" data-category="apparel" data-img="assets/car_hero.jpg">
+          <div class="product-img-box">
+            <span class="product-badge">New Apparel</span>
+            <div style="background-color: #16161a; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+              <i data-lucide="shirt" style="width: 8rem; height: 8rem; color: var(--accent-gold); opacity: 0.85;"></i>
+              <span style="position: absolute; bottom: 2rem; font-size: 1.1rem; color: var(--text-secondary); font-family: var(--font-heading); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Respect The Shooter</span>
+            </div>
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">"Respect The Shooter" Premium Tee</h3>
+            <div class="product-meta">
+              <span class="product-price">$24.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card glass-card" data-id="tsf-creator-hoodie" data-name="TSF Creator Heavyweight Hoodie" data-price="49.99" data-category="apparel" data-img="assets/car_hero.jpg">
+          <div class="product-img-box">
+            <span class="product-badge">Winter Special</span>
+            <div style="background-color: #16161a; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+              <i data-lucide="pocket" style="width: 8rem; height: 8rem; color: var(--accent-gold); opacity: 0.85;"></i>
+              <span style="position: absolute; bottom: 2rem; font-size: 1.1rem; color: var(--text-secondary); font-family: var(--font-heading); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Heavy Hoodie</span>
+            </div>
+            <div class="product-actions">
+              <button class="product-action-btn add-to-cart-quick-btn" title="Add to Cart"><i data-lucide="shopping-cart"></i></button>
+              <button class="product-action-btn view-product-detail-btn" title="View Details"><i data-lucide="maximize-2"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">TSF Creator Heavyweight Hoodie</h3>
+            <div class="product-meta">
+              <span class="product-price">$49.99</span>
+              <div class="product-rating">
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+                <i data-lucide="star" style="fill: var(--accent-gold); width: 1.4rem; height: 1.4rem;"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col-brand">
+        <h3>THE SHUTTER FACTORY<span>.</span></h3>
+        <p class="footer-desc">
+          Professional automotive media and custom content studio. Utilizing over 5 years of photography and videography experience to capture speed, stance, and style.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
+          <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services & Package Builder</a>
+          <a href="shop.html">Merchandise Shop</a>
+          <a href="index.html#contact">Contact & Bookings</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Studio Policies</h4>
+        <div class="footer-links">
+          <a href="#" class="policy-link-trigger" data-type="privacy">Privacy Policy</a>
+          <a href="#" class="policy-link-trigger" data-type="accessibility">Accessibility Statement</a>
+          <a href="#" class="policy-link-trigger" data-type="shipping">Shipping Policy</a>
+          <a href="#" class="policy-link-trigger" data-type="terms">Terms & Conditions</a>
+          <a href="#" class="policy-link-trigger" data-type="refund">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 The Shutter Factory. All Rights Reserved. Powered by TSF Studios.</p>
+    </div>
+  </footer>
+
+  <!-- --- SLIDE-OUT SHOPPING CART PANEL --- -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Cart</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Cart"><i data-lucide="x"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+      <!-- Dynamic list in js -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Subtotal</span>
+        <span class="cart-total-val" id="cart-total-val">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" id="checkout-btn">
+        Proceed to Checkout <i data-lucide="credit-card" class="btn-icon"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- --- INTERACTIVE MODAL (PRODUCT DETAILS) --- -->
+  <div class="modal" id="interactive-modal">
+    <button class="modal-close" id="modal-close-btn" aria-label="Close Dialog"><i data-lucide="x"></i></button>
+    
+    <!-- Product Details Card -->
+    <div class="glass-card dialog-modal-card" id="dialog-modal-content" style="display: none;">
+      <div class="dialog-modal-header">
+        <h3 class="dialog-modal-title" id="dialog-title">Product Details</h3>
+      </div>
+      <div style="display: flex; gap: 3rem; flex-direction: column; align-items: center;">
+        <div id="dialog-product-img-box" style="width: 15rem; height: 15rem; background-color: var(--bg-primary); border-radius: 12px; border: 1px solid var(--border-glass); display: flex; align-items: center; justify-content: center;">
+          <img src="" id="dialog-product-img" style="width: 85%; height: 85%; object-fit: contain;">
+        </div>
+        <div style="width: 100%; text-align: left;">
+          <p id="dialog-product-desc" style="color: var(--text-secondary); font-size: 1.4rem; line-height: 1.6; margin-bottom: 2rem;">
+            This is a premium high-quality official product from The Shutter Factory studio merchandise collection.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-glass); padding-top: 2rem;">
+            <span style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 700; color: var(--accent-gold);" id="dialog-product-price">$0.00</span>
+            <button class="btn btn-primary" id="dialog-add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Generic Dialog Checkout / Status Layout -->
+    <div class="glass-card dialog-modal-card" id="generic-modal-content" style="display: none; max-width: 450px; text-align: center;">
+      <div id="generic-modal-icon-box" style="width: 6.5rem; height: 6.5rem; border-radius: 50%; background-color: rgba(var(--accent-gold-rgb), 0.08); border: 1px solid rgba(var(--accent-gold-rgb), 0.2); display: flex; align-items: center; justify-content: center; font-size: 2.6rem; color: var(--accent-gold); margin: 0 auto 2.5rem auto;">
+        <i data-lucide="check-circle-2"></i>
+      </div>
+      <h3 class="dialog-modal-title" id="generic-title" style="margin-bottom: 1.5rem;">Success</h3>
+      <p id="generic-message" style="color: var(--text-secondary); font-size: 1.5rem; line-height: 1.6; margin-bottom: 3rem;">
+        Action was completed successfully.
+      </p>
+      <button class="btn btn-primary" style="width: 100%;" id="generic-close-btn">Continue</button>
+    </div>
+  </div>
+
+  <!-- --- JAVASCRIPT SOURCES --- -->
+  <script src="js/app.js"></script>
+  <script src="js/shop.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

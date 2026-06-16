@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services & Custom Package Builder | The Shutter Factory</title>
+  <meta name="description" content="Choose from car show coverage, rolling shots, cinematic car promos, track drone views, and exhaust build series. Build your custom automotive media package.">
+  <link rel="icon" type="image/x-icon" href="https://static.parastorage.com/client/pfavico.ico">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lucide Icons for premium visual styling -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- --- NAVIGATION NAVBAR --- -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        THE SHUTTER FACTORY<span>.</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link" id="nav-home-link">Home</a></li>
+        <li><a href="services.html" class="nav-link active" id="nav-services-link">Services</a></li>
+        <li><a href="shop.html" class="nav-link" id="nav-shop-link">Shop</a></li>
+        <li><a href="index.html#contact" class="nav-link" id="nav-contact-link">Contact</a></li>
+      </ul>
+      <button class="nav-cart-btn" id="nav-cart-btn" aria-label="Open Shopping Cart">
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close" style="display: none;"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- --- SERVICES HERO TITLE --- -->
+  <header class="section" style="padding-top: 15rem; padding-bottom: 4rem; text-align: center;">
+    <div class="container">
+      <span class="section-subtitle">Automotive Media Pricing</span>
+      <h1 class="section-title" style="font-size: 5rem;">Build Your Custom Package</h1>
+      <p style="color: var(--text-secondary); max-width: 700px; margin: 2rem auto 3.5rem auto; font-size: 1.6rem; line-height: 1.7;">
+        Select the automotive photography and videography services you require below. Our interactive calculator will compute a real-time estimate, and you can submit your custom selection directly to book a session.
+      </p>
+
+      <!-- Looping Video Reel Banner -->
+      <div class="glass-card" style="max-width: 850px; margin: 0 auto; overflow: hidden; border-radius: 16px; aspect-ratio: 16/9; box-shadow: var(--shadow-premium); border: 1px solid var(--border-glass);">
+        <video src="assets/video_2.mp4" poster="assets/car_hero.jpg" autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover; opacity: 0.75;"></video>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- DETAILED SERVICES GRID & BUILDER --- -->
+  <section class="section" style="padding-top: 2rem;">
+    <div class="container">
+      
+      <!-- VIDEOGRAPHY SERVICES SECTION -->
+      <div style="margin-bottom: 8rem;">
+        <h2 style="font-family: var(--font-heading); font-size: 3rem; font-weight: 800; border-bottom: 1px solid var(--border-glass); padding-bottom: 1.5rem; margin-bottom: 4rem; display: flex; align-items: center; gap: 1.5rem;">
+          <i data-lucide="video" style="color: var(--accent-gold);"></i> Videography Services
+        </h2>
+        
+        <div class="services-grid-detailed">
+          <!-- Service 1 -->
+          <div class="service-item-detail glass-card" data-service-id="video-event" data-price="450" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Car Show Event Coverage</h3>
+            <span class="service-detail-price">$450 base price</span>
+            <p class="service-detail-desc">Full professional video recording of automotive shows and meets. Includes editing, rollout recap videos, and highlights.</p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-item-detail glass-card" data-service-id="video-cinematic" data-price="600" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Cinematic Car Promos</h3>
+            <span class="service-detail-price">$600 base price</span>
+            <p class="service-detail-desc">Stunning cinematic feature promo for private builds, details, or rollouts. 4K quality with motion rigs and color grading.</p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-item-detail glass-card" data-service-id="video-interview" data-price="300" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Owner Spotlights & Interviews</h3>
+            <span class="service-detail-price">$300 base price</span>
+            <p class="service-detail-desc">Dedicated video interview discussing the build process, modifications list, and driving feel. Multi-camera setup.</p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-item-detail glass-card" data-service-id="video-short" data-price="200" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">TikToks & Reels Clips</h3>
+            <span class="service-detail-price">$200 base price</span>
+            <p class="service-detail-desc">High-impact vertical video shorts highlighting exhausts, engine revs, launch controls, and aesthetics for social channels.</p>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-item-detail glass-card" data-service-id="video-youtube" data-price="400" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Exhaust & Build YouTube Series</h3>
+            <span class="service-detail-price">$400 base price</span>
+            <p class="service-detail-desc">Dedicated episodic recording, exhaust decibel testings, dyno rolls, and modification vlog assets optimized for YouTube.</p>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-item-detail glass-card" data-service-id="video-product" data-price="350" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Custom Automotive Part Ads</h3>
+            <span class="service-detail-price">$350 base price</span>
+            <p class="service-detail-desc">Video ad production for parts brands (wheels, exhausts, body kits, styling products) highlighting installation and textures.</p>
+          </div>
+
+          <!-- Service 7 -->
+          <div class="service-item-detail glass-card" data-service-id="video-drone" data-price="250" data-category="videography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Track & Drift Drone Coverage</h3>
+            <span class="service-detail-price">$250 base price</span>
+            <p class="service-detail-desc">4K dynamic drone tracking (FPV chase views) of cars on track days, drift courses, or mountain rollouts. Certified operator.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHOTOGRAPHY SERVICES SECTION -->
+      <div style="margin-bottom: 8rem;">
+        <h2 style="font-family: var(--font-heading); font-size: 3rem; font-weight: 800; border-bottom: 1px solid var(--border-glass); padding-bottom: 1.5rem; margin-bottom: 4rem; display: flex; align-items: center; gap: 1.5rem;">
+          <i data-lucide="camera" style="color: var(--accent-gold);"></i> Photography Services
+        </h2>
+        
+        <div class="services-grid-detailed">
+          <!-- Service 1 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-event" data-price="350" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Car Show Stills Coverage</h3>
+            <span class="service-detail-price">$350 base price</span>
+            <p class="service-detail-desc">Full high-resolution coverage of car meets, rollouts, or exhibitions. Includes edited gallery and online download link.</p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-portraits" data-price="250" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Rolling Shots & Motion Blurs</h3>
+            <span class="service-detail-price">$250 base price</span>
+            <p class="service-detail-desc">Motion rolling photography of cars speeding on highways or tracks, featuring clean dynamic wheel motion blur.</p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-headshots" data-price="150" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Clean Car Meet Stills</h3>
+            <span class="service-detail-price">$150 base price</span>
+            <p class="service-detail-desc">Short photoshoot of your car parked at a clean location (industrial, structural, or scenic) under golden lighting.</p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-social" data-price="200" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Social Media Feature Photos</h3>
+            <span class="service-detail-price">$200 base price</span>
+            <p class="service-detail-desc">Stills optimized for Instagram grids and car groups, capturing extreme stance, wheels, exhaust pipes, and custom details.</p>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-product" data-price="250" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Automotive Part Ad Shooting</h3>
+            <span class="service-detail-price">$250 base price</span>
+            <p class="service-detail-desc">Product photography for custom car parts, turbos, wheels, suspension coils, or styling gear in studio or trackside.</p>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-estate" data-price="300" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Dealership Inventory Stills</h3>
+            <span class="service-detail-price">$300 base price</span>
+            <p class="service-detail-desc">High-quality promotional inventory photography for high-end luxury, performance, or custom car dealerships.</p>
+          </div>
+
+          <!-- Service 7 -->
+          <div class="service-item-detail glass-card" data-service-id="photo-aerial" data-price="200" data-category="photography">
+            <div class="service-checkbox"></div>
+            <h3 class="service-detail-title">Aerial Trackside Views</h3>
+            <span class="service-detail-price">$200 base price</span>
+            <p class="service-detail-desc">Drone photography showing high-altitude layouts of drift courses, tracks, or line-ups of custom builds at car shows.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE PACKAGE BUILDER SUMMARY & BOOKING FORM -->
+      <div id="builder" class="builder-summary-container">
+        <div class="builder-summary glass-card">
+          <div class="builder-left">
+            <h3 id="builder-count-label">0 Services Selected</h3>
+            <p id="builder-services-list">Select your services above to build a custom package.</p>
+          </div>
+          <div class="builder-right">
+            <div class="builder-price-display">
+              <span class="price-label">Estimated Total</span>
+              <span class="price-amount" id="builder-total-price">$0</span>
+            </div>
+            <button class="btn btn-primary" id="open-booking-modal-btn" disabled>
+              Book Selected Package <i data-lucide="calendar" class="btn-icon"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col-brand">
+        <h3>THE SHUTTER FACTORY<span>.</span></h3>
+        <p class="footer-desc">
+          Professional automotive media and custom content studio. Utilizing over 5 years of photography and videography experience to capture speed, stance, and style.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
+          <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services & Package Builder</a>
+          <a href="shop.html">Merchandise Shop</a>
+          <a href="index.html#contact">Contact & Bookings</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Studio Policies</h4>
+        <div class="footer-links">
+          <a href="#" class="policy-link-trigger" data-type="privacy">Privacy Policy</a>
+          <a href="#" class="policy-link-trigger" data-type="accessibility">Accessibility Statement</a>
+          <a href="#" class="policy-link-trigger" data-type="shipping">Shipping Policy</a>
+          <a href="#" class="policy-link-trigger" data-type="terms">Terms & Conditions</a>
+          <a href="#" class="policy-link-trigger" data-type="refund">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 The Shutter Factory. All Rights Reserved. Powered by TSF Studios.</p>
+    </div>
+  </footer>
+
+  <!-- --- SLIDE-OUT SHOPPING CART PANEL --- -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Cart</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Cart"><i data-lucide="x"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+      <!-- Dynamic list in js -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Subtotal</span>
+        <span class="cart-total-val" id="cart-total-val">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" id="checkout-btn">
+        Proceed to Checkout <i data-lucide="credit-card" class="btn-icon"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- --- INTERACTIVE BOOKING FORM MODAL --- -->
+  <div class="modal" id="interactive-modal">
+    <button class="modal-close" id="modal-close-btn" aria-label="Close Dialog"><i data-lucide="x"></i></button>
+    
+    <!-- Booking Dialog -->
+    <div class="glass-card dialog-modal-card" id="booking-modal-content" style="display: none; max-width: 600px;">
+      <div class="dialog-modal-header">
+        <h3 class="dialog-modal-title">Book Custom Package</h3>
+      </div>
+      <form id="booking-form-element">
+        <div class="form-grid" style="margin-bottom: 2.5rem;">
+          <div class="form-group">
+            <label for="booking-name" class="form-label">Full Name</label>
+            <input type="text" id="booking-name" class="form-input" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="booking-email" class="form-label">Email Address</label>
+            <input type="email" id="booking-email" class="form-input" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <label for="booking-phone" class="form-label">Phone Number</label>
+            <input type="tel" id="booking-phone" class="form-input" placeholder="Your Phone" required>
+          </div>
+          <div class="form-group">
+            <label for="booking-date" class="form-label">Preferred Session Date</label>
+            <input type="date" id="booking-date" class="form-input" required>
+          </div>
+          <div class="form-group full-width">
+            <label for="booking-details" class="form-label">Specific Request / Build Info</label>
+            <textarea id="booking-details" class="form-input" placeholder="Tell us more about your build (make, model, modifications) or specific car show event location details..." style="min-height: 80px;"></textarea>
+          </div>
+        </div>
+        
+        <div style="border-top: 1px solid var(--border-glass); padding-top: 2rem; display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <span class="price-label">Package Est.</span>
+            <span style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--accent-gold);" id="booking-modal-price-display">$0</span>
+          </div>
+          <button type="submit" class="btn btn-primary" id="booking-submit-btn">Submit Booking</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Product Details Placeholder (reused if clicked from cart sidebar) -->
+    <div class="glass-card dialog-modal-card" id="dialog-modal-content" style="display: none;">
+      <div class="dialog-modal-header">
+        <h3 class="dialog-modal-title" id="dialog-title">Product Details</h3>
+      </div>
+      <div style="display: flex; gap: 3rem; flex-direction: column; align-items: center;">
+        <div id="dialog-product-img-box" style="width: 15rem; height: 15rem; background-color: var(--bg-primary); border-radius: 12px; border: 1px solid var(--border-glass); display: flex; align-items: center; justify-content: center;">
+          <img src="" id="dialog-product-img" style="width: 85%; height: 85%; object-fit: contain;">
+        </div>
+        <div style="width: 100%; text-align: left;">
+          <p id="dialog-product-desc" style="color: var(--text-secondary); font-size: 1.4rem; line-height: 1.6; margin-bottom: 2rem;">
+            This is a premium high-quality official product from The Shutter Factory studio merchandise collection.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-glass); padding-top: 2rem;">
+            <span style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 700; color: var(--accent-gold);" id="dialog-product-price">$0.00</span>
+            <button class="btn btn-primary" id="dialog-add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- JAVASCRIPT SOURCES --- -->
+  <script src="js/app.js"></script>
+  <script src="js/builder.js"></script>
+  <script src="js/shop.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
